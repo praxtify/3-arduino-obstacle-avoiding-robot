@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="docs/kapak.jpg" alt="Obstacle-avoiding robot — Praxtify" width="100%">
+<a href="https://youtu.be/aVRKdshWvJ8"><img src="docs/kapak.jpg" alt="Obstacle-avoiding robot — Praxtify · watch the video on YouTube" width="100%"></a>
 
 ### 🇬🇧 [English](#en) &nbsp;·&nbsp; 🇹🇷 [Türkçe](#tr) &nbsp;·&nbsp; 🇩🇪 [Deutsch](#de)
 
@@ -18,7 +18,7 @@
 
 # Obstacle-Avoiding Robot with Arduino · UNO R4 WiFi + L298N + HC-SR04
 
-[![Video tutorial: coming soon](https://img.shields.io/badge/Video_Tutorial-Coming_Soon-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@praxtify)
+[![Watch the video tutorial on YouTube](https://img.shields.io/badge/Video_Tutorial-Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/aVRKdshWvJ8)
 [![Website: praxtify.com](https://img.shields.io/badge/praxtify.com-Website-111111?style=for-the-badge)](https://praxtify.com)
 
 **We put the sensor from our radar project on wheels.** The robot drives forward while the HC-SR04 measures the way ahead.
@@ -59,7 +59,7 @@ and turns toward the side with more free space.
 | Decision logic | Stop → back up → look both ways → turn toward the open side |
 | Servo control | Turning the sensor to 30° (right) and 150° (left) with the `Servo` library |
 
-The whole Arduino code is **a single file, 86 lines**: [`engel_robot/engel_robot.ino`](engel_robot/engel_robot.ino). It is identical to the code explained in the video.
+The whole Arduino code is **a single file, 86 lines**: [`engel_robot/engel_robot.ino`](engel_robot/engel_robot.ino). It is identical to the code explained in the [video](https://youtu.be/aVRKdshWvJ8) (audio in English, Turkish and German).
 
 ## Hardware
 
@@ -306,7 +306,7 @@ For questions, bugs or suggestions, open an [issue](../../issues). If you like t
 
 # Arduino ile Engelden Kaçan Robot · UNO R4 WiFi + L298N + HC-SR04
 
-[![Video anlatım: yakında](https://img.shields.io/badge/Video_Anlat%C4%B1m-Yak%C4%B1nda-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@praxtify)
+[![Video anlatımı YouTube'da izle](https://img.shields.io/badge/Video_Anlat%C4%B1m-YouTube%27da_%C4%B0zle-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/aVRKdshWvJ8)
 [![Web sitesi: praxtify.com](https://img.shields.io/badge/praxtify.com-Web_Sitesi-111111?style=for-the-badge)](https://praxtify.com)
 
 **Radar projemizdeki sensörü tekerleklere bindirdik.** Robot ileri giderken HC-SR04 önünü ölçer. Engel 25 cm'den yakına gelince
@@ -346,7 +346,7 @@ durur, biraz geri çekilir, SG90 servoyla sensörü sağa ve sola çevirir ve ha
 | Karar mantığı | Dur → geri çekil → iki yana bak → boş tarafa dön |
 | Servo kontrolü | `Servo` kütüphanesiyle sensörü 30°'ye (sağ) ve 150°'ye (sol) çevirmek |
 
-Arduino kodunun tamamı **tek dosya, 86 satır**: [`engel_robot/engel_robot.ino`](engel_robot/engel_robot.ino). Videoda anlatılan kodla birebir aynıdır.
+Arduino kodunun tamamı **tek dosya, 86 satır**: [`engel_robot/engel_robot.ino`](engel_robot/engel_robot.ino). [Videoda](https://youtu.be/aVRKdshWvJ8) anlatılan kodla birebir aynıdır (Türkçe, İngilizce ve Almanca ses).
 
 ## Donanım
 
@@ -587,7 +587,7 @@ Soru, hata ya da öneri için bir [issue](../../issues) aç. Projeyi beğendiyse
 
 # Hindernisvermeidender Roboter mit Arduino · UNO R4 WiFi + L298N + HC-SR04
 
-[![Video-Tutorial: demnächst](https://img.shields.io/badge/Video_Tutorial-Demn%C3%A4chst-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@praxtify)
+[![Video-Tutorial auf YouTube ansehen](https://img.shields.io/badge/Video--Tutorial-Auf_YouTube_ansehen-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/aVRKdshWvJ8)
 [![Website: praxtify.com](https://img.shields.io/badge/praxtify.com-Website-111111?style=for-the-badge)](https://praxtify.com)
 
 **Wir haben den Sensor aus unserem Radarprojekt auf Räder gesetzt.** Der Roboter fährt vorwärts, während der HC-SR04 nach vorne misst.
@@ -628,7 +628,7 @@ und biegt zu der Seite ab, auf der mehr Platz ist.
 | Entscheidungslogik | Anhalten → zurücksetzen → in beide Richtungen schauen → zur freien Seite abbiegen |
 | Servosteuerung | Den Sensor mit der `Servo`-Bibliothek auf 30° (rechts) und 150° (links) drehen |
 
-Der gesamte Arduino-Code ist **eine einzige Datei mit 86 Zeilen**: [`engel_robot/engel_robot.ino`](engel_robot/engel_robot.ino). Er ist identisch mit dem Code aus dem Video.
+Der gesamte Arduino-Code ist **eine einzige Datei mit 86 Zeilen**: [`engel_robot/engel_robot.ino`](engel_robot/engel_robot.ino). Er ist identisch mit dem Code aus dem [Video](https://youtu.be/aVRKdshWvJ8) (Ton auf Deutsch, Englisch und Türkisch).
 
 ## Hardware
 
